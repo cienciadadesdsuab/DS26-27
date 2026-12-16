@@ -26,6 +26,7 @@ Once open, use **File → Save a copy in Drive** to get your own editable copy t
 | Session 8 - Probabilities | 11_Probabilities_Colab | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Laboratoris/Session%208%20-%20Probabilities/11_Probabilities_Colab.ipynb) |
 | Session 8 - Probabilities | 11_Probabilities_Rodalies_Colab | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Laboratoris/Session%208%20-%20Probabilities/11_Probabilities_Rodalies_Colab.ipynb) |
 | Session 9 - K Nearest Neighbors | 12_K_Nearest_Neighbors_Colab | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Laboratoris/Session%209%20-%20K%20Nearest%20Neighbors/12_K_Nearest_Neighbors_Colab.ipynb) |
+| Session 10 - Recommender Systems | 13_Recommender_Systems_Colab | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Laboratoris/Session%2010%20-%20Recommender%20Systems/13_Recommender_Systems_Colab.ipynb) |
 
 ### Problemes
 
@@ -41,6 +42,7 @@ Once open, use **File → Save a copy in Drive** to get your own editable copy t
 | Session 7 - Problems | 09_Problems_PCA | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Problemes/Session%207%20-%20Problems/09_Problems_PCA.ipynb) |
 | Session 8 - Problems | 10_Problems_Probabilities | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Problemes/Session%208%20-%20Problems/10_Problems_Probabilities.ipynb) |
 | Session 9 - Problems | 12_Problems_K_Nearest_Neighbors | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Problemes/Session%209%20-%20Problems/12_Problems_K_Nearest_Neighbors.ipynb) |
+| Session 10 - Problems | 13_Problems_Recommender_Systems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cienciadadesdsuab/DS26-27/blob/main/Problemes/Session%2010%20-%20Problems/13_Problems_Recommender_Systems.ipynb) |
 
 ## For instructors
 
